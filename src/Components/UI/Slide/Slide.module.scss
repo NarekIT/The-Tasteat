@@ -1,0 +1,44 @@
+.slide {
+    padding: 0 50px 0 40px;
+    background-color: #343942;
+    width: 544px !important;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    margin-right: 30px;
+    height: 100%;
+}
+
+.slideUser {
+    display: flex;
+    gap: 30px;
+
+    .slideUserName {
+        display: flex;
+        flex-direction: column;
+
+        h6 {
+            font-family: "Cormorant Infant", serif;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 42px;
+            letter-spacing: 0.2px;
+            color: #fff;
+        }
+
+        span {
+            font-size: 20px;
+            line-height: 30px;
+            letter-spacing: 0.2px;
+            font-weight: 400;
+            color: #E1B168;
+        }
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .slide {
+
+        width: 300px !important;
+
+    }
+}

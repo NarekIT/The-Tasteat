@@ -1,0 +1,314 @@
+    header {
+        background-color: #292E36;
+
+
+        .headerContent {
+            display: flex;
+            flex-direction: column;
+
+            .headerLogoPart {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 50px 0 49.4px 0;
+
+
+                .logo {
+                    width: 378px;
+
+                    .logoButton {
+                        width: 100%;
+                        background-color: transparent;
+                        outline: 0;
+                        border: 0;
+                        cursor: pointer;
+
+                        img {
+                            width: 100%;
+                        }
+                    }
+                }
+
+                .reservation {
+                    font-size: 22px;
+                    color: #fff;
+                    letter-spacing: 0.44px !important;
+                    font-weight: 400;
+                    padding: 20px 86px !important;
+                    background-color: transparent;
+                    outline: 0;
+                    border: 1px solid #E1B168;
+                    cursor: pointer;
+                    transition: 0.3s;
+
+                    &:hover {
+                        background-color: #E1B168;
+                        color: #292E36;
+                    }
+                }
+            }
+
+            .straightԼine {
+                background-color: #5C6168;
+                width: 100%;
+                height: 1px;
+            }
+
+            .navbar {
+                padding: 30px 0;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .hamburger {
+                    display: none;
+                    background-color: transparent;
+                    border: 0;
+                    outline: 0;
+                    font-size: 37px;
+                    color: #fff;
+                }
+
+                nav {
+                    display: flex;
+                    align-items: center;
+                    gap: 60px;
+
+                    .navLink {
+                        color: #fff;
+                        font-size: 20px;
+                        font-weight: 400;
+                        transition: 0.3s;
+
+                        &:hover {
+                            color: #E1B168;
+                        }
+                    }
+
+
+                }
+
+                .icon {
+                    display: flex;
+                    align-items: center;
+                    gap: 20.37px;
+
+                    button {
+                        background-color: transparent;
+                        border: 0;
+                        outline: 0;
+                        width: 23.63px;
+                        height: 22.75px;
+                        cursor: pointer;
+
+                        img {
+                            width: 100%;
+                            height: 22.75px;
+                        }
+                    }
+                }
+
+                .iconClosed {
+                    display: flex;
+                    align-items: center;
+                    gap: 20.37px;
+
+                    button {
+                        background-color: transparent;
+                        border: 0;
+                        outline: 0;
+                        width: 23.63px;
+                        height: 22.75px;
+                        cursor: pointer;
+
+                        img {
+                            width: 100%;
+                            height: 22.75px;
+                        }
+                    }
+                }
+            }
+
+            .dottedLine {
+                width: 100%;
+                height: 1px;
+                background-image: repeating-linear-gradient(to right,
+                        #ffffffae,
+                        #ffffffae 15px,
+                        transparent 15px,
+                        transparent 20px);
+
+            }
+        }
+
+        // media
+
+        @media only screen and (max-width: 1200px) {
+
+            .headerContent {
+                .headerLogoPart {
+                    .logo {
+                        width: 310px;
+                    }
+
+                    .reservation {
+                        padding: 16px 86px !important;
+                    }
+                }
+
+                .navbar {
+                    nav {
+                        gap: 45px;
+                    }
+                }
+            }
+        }
+
+        @media only screen and (max-width: 992px) {
+
+            .headerContent {
+                .headerLogoPart {
+
+
+                    .logo {
+                        width: 235px;
+                    }
+
+                    .reservation {
+                        padding: 16px 56px !important;
+                    }
+                }
+
+                .navbar {
+                    .icon {
+                        gap: 15px;
+                    }
+
+                    nav {
+                        gap: 25px;
+
+                        .navLink {
+                            font-size: 19px;
+                        }
+                    }
+                }
+            }
+        }
+
+        @media only screen and (max-width: 768px) {
+            .headerContent {
+                .headerLogoPart {
+                    flex-direction: column;
+                    gap: 10px;
+                    padding: 25px 0;
+
+
+                    .reservation {
+                        padding: 12px 56px !important;
+                    }
+
+                    .logo {
+                        order: 1;
+                    }
+
+
+                    .reservation {
+                        order: 3 !important;
+                    }
+                }
+
+                .navbar {
+                    flex-direction: column;
+                    align-items: flex-end;
+                    gap: 10px;
+
+                    .hamburger {
+                        display: block;
+                    }
+
+                    nav {
+                        width: 100%;
+                        justify-content: space-between;
+                        flex-wrap: wrap;
+                        gap: 20.37px;
+
+                        .navLink {
+                            width: 23%;
+                            align-self: flex-end;
+                            text-align: center;
+                        }
+                    }
+
+                    .menu,
+                    .menuClosed {
+                        overflow: hidden;
+                        width: 100%;
+                        transition: max-height 0.4s ease, opacity 0.4s ease;
+                    }
+
+                    .menu {
+                        max-height: 500px;
+                        opacity: 1;
+                    }
+
+                    .menuClosed {
+                        max-height: 0;
+                        opacity: 0;
+                    }
+
+                    .icon,
+                    .iconClosed {
+                        display: flex;
+                        align-items: center;
+                        gap: 20px;
+                        transition: max-height 0.4s ease, opacity 0.4s ease;
+                    }
+
+                    .icon {
+                        max-height: 50px;
+                        opacity: 1;
+                        margin: auto;
+                    }
+
+                    .iconClosed {
+                        max-height: 0;
+                        opacity: 0;
+                        margin: auto;
+
+                    }
+                }
+            }
+        }
+
+
+        @media only screen and (max-width: 576px) {
+            .headerContent {
+                .navbar {
+                    nav {
+                        justify-content: flex-end;
+                        flex-direction: column;
+
+                        .navLink {
+                            text-align: end;
+                            width: 100%;
+                        }
+                    }
+
+                    .icon {
+                        max-height: 50px;
+                        opacity: 1;
+                        margin: inherit;
+                    }
+
+                    .iconClosed {
+                        max-height: 0;
+                        opacity: 0;
+                        margin: inherit;
+
+                    }
+
+                }
+
+            }
+        }
+    }

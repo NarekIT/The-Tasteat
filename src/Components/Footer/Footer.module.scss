@@ -1,0 +1,273 @@
+@mixin mainSpan {
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22.5px;
+    letter-spacing: 3px;
+    color: #fff;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    padding-top: 4.34px;
+    padding-bottom: 2px;
+}
+
+footer {
+    background-color: #292E36;
+    padding: 130px 0 25px 0;
+
+    .footerLogo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 22px;
+            line-height: 33px;
+            font-weight: 400;
+            letter-spacing: 0.2px;
+        }
+
+        .footerIcon {
+            display: flex;
+            gap: 25px;
+        }
+    }
+
+    .mainTextFooter {
+        width: 303px;
+        margin: auto;
+        margin-bottom: 25px;
+        margin-top: 12px;
+
+        p {
+
+            font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 0.2px;
+            line-height: 30px;
+            color: #fff;
+            text-align: center;
+        }
+    }
+
+    .contcat {
+        display: flex;
+        justify-content: space-between;
+
+        .contactInformationOne {
+            .contactSpan {
+                span {
+                    @include mainSpan;
+                }
+            }
+
+            p {
+                font-size: 20px;
+                font-weight: 400;
+                letter-spacing: 0.2px;
+                line-height: 30px;
+                color: #fff;
+                margin-top: 33px;
+            }
+
+            .number,
+            .mail {
+                font-size: 19px;
+                font-weight: 400;
+                letter-spacing: 0.2px;
+                line-height: 30px;
+                color: #E1B168;
+                display: block;
+                margin-top: 5px;
+            }
+        }
+
+        .contactInformationTwo {
+            form {
+                input {
+                    font-size: 22px;
+                    font-weight: 400;
+                    line-height: 33px;
+                    letter-spacing: 0.2px;
+                    color: #fff;
+                    padding: 17px 10px 17px 24px;
+                    background-color: transparent;
+                    outline: 0;
+                    border: 1px solid #858585;
+                    width: 456px;
+
+                    &::placeholder {
+                        color: #fff;
+                    }
+                }
+
+                button {
+                    font-size: 22px;
+                    line-height: 33px;
+                    font-weight: 400;
+                    letter-spacing: 0.2px;
+                    color: black;
+                    padding: 17px 50px;
+                }
+            }
+        }
+
+        .contactInformationThree {
+            .contactSpan {
+                margin-bottom: 28px !important;
+
+                span {
+                    @include mainSpan;
+                }
+            }
+
+            p {
+                span {
+                    color: #E1B168;
+                    margin-right: 10px;
+                }
+
+                font-size: 20px;
+                line-height: 30px;
+                font-weight: 400;
+                letter-spacing: 0.2px;
+                color: #fff;
+                margin-top: 5px;
+            }
+        }
+    }
+
+    .footerLastPart {
+        margin-top: 18px;
+        padding-top: 25px;
+        border-top: 1px solid #575B62;
+
+        .footerLastPartContent {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            p {
+                font-size: 20px;
+                line-height: 30px;
+                font-weight: 400;
+                letter-spacing: 0.2px;
+                color: #fff;
+                text-align: center;
+
+                span {
+                    color: #E1B168;
+                }
+            }
+
+            .footerLinks {
+                display: flex;
+                align-items: center;
+                gap: 25px;
+
+                .FooterLink {
+                    color: #E1B168;
+                    font-size: 20px;
+                    font-weight: 400;
+                    line-height: 30px;
+                    letter-spacing: 0.2px;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 1400px) {
+        .contactInformationTwo {
+            form {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .contcat {
+            .contactInformationTwo {
+                form {
+                    input {
+                        width: 360px;
+                    }
+                }
+            }
+        }
+
+        .footerLastPart {
+            .footerLastPartContent {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+
+    }
+
+    @media only screen and (max-width: 992px) {
+
+        .footerLogo {
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 20px;
+
+            .navLink {
+                order: -1;
+            }
+
+            .a {
+                order: 2;
+            }
+
+            .footerIcon {
+                order: 3;
+            }
+        }
+
+        .contcat {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .footerLogo {
+            width: 100%;
+            margin: auto;
+
+            .navLink {
+                width: 100%;
+                margin: auto;
+
+                img {
+                    width: 80%;
+                    margin: auto;
+                    display: block;
+                }
+            }
+        }
+
+        .footerLastPart {
+            .footerLinks {
+                flex-direction: column;
+            }
+        }
+
+        .contcat {
+            .contactInformationTwo {
+                form {
+                    input {
+                        width: 300px;
+                    }
+                }
+            }
+        }
+    }
+}

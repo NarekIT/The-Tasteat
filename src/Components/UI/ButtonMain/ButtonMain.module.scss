@@ -1,0 +1,39 @@
+.buttonMain {
+    font-size: 22px;
+    color: #fff;
+    letter-spacing: 0.2px;
+    font-weight: 400;
+    padding: 20px 57px;
+    background-color: transparent;
+    outline: 0;
+    border: 1px solid #E1B168;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        background-color: #E1B168;
+        color: #292E36;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .buttonMain {
+        padding: 16px 57.4px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .buttonMain {
+        padding: 16px 27.4px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .buttonMain {
+        padding: 12px 27.4px;
+    }
+
+    .buttonMain {
+        order: 2;
+    }
+}

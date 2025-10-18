@@ -1,0 +1,64 @@
+.popularDishes {
+    img {
+        width: 100%;
+        margin-bottom: 9px;
+    }
+
+    .titleAndPrice {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        h6 {
+            font-family: "Cormorant Infant", serif;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 42px;
+            letter-spacing: 0.2px;
+            color: #292E36;
+        }
+
+        span {
+            font-family: "Cormorant Infant", serif;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 42px;
+            letter-spacing: 0.2px;
+            color: #292E36;
+        }
+    }
+
+    .line {
+        width: 100%;
+        height: 1px;
+        background-color: #DCDCDC;
+        margin: 12px 0;
+    }
+
+    p {
+        font-style: 20px;
+        font-weight: 400;
+        line-height: 30px;
+        letter-spacing: 0.2px;
+        color: #555;
+
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .popularDishes {
+        h6 {
+            font-size: 25px;
+        }
+
+        span {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+    }
+
+
+}

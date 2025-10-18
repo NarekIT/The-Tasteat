@@ -1,0 +1,116 @@
+    .ChickenBurger {
+        background-image: url('../../../assets/img/dishesCardBgOne.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .ChickenPizza {
+        background-image: url('../../../assets//img/dishesCardBgTwo.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .dishes {
+        padding: 67px 40px 45px 37px;
+        width: calc(50% - 15px);
+
+        .dishesContent {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .dishesContentText {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                width: 255px;
+
+                .dishesDiscount {
+                    margin-top: 38px;
+
+                    span {
+                        font-size: 15px;
+                        letter-spacing: 4.5px;
+                        font-weight: 400;
+                        line-height: 22.5px;
+                        color: #292E36;
+                        margin-bottom: 8px;
+                        padding-top: 5px;
+                        border-top: 1px solid #292E36;
+                        border-bottom: 1px solid #292E36;
+                    }
+
+                }
+
+                h2 {
+                    font-family: "Cormorant Infant", serif;
+                    font-size: 40px;
+                    line-height: 56px;
+                    letter-spacing: 0.2px;
+                    font-weight: 400;
+                    color: #292E36;
+                    margin-top: 12px;
+                    margin-bottom: 5px;
+                }
+
+                p {
+                    font-size: 20px;
+                    line-height: 30px;
+                    letter-spacing: 0.2px;
+                    font-weight: 400;
+                    color: #555;
+                }
+            }
+
+            .dishesContentImg {
+                width: 47%;
+
+                img {
+                    width: 100%;
+                }
+            }
+        }
+
+
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .dishes {
+            width: 50%;
+            min-width: 665px;
+        }
+
+    }
+
+    @media only screen and (max-width: 992px) {
+        .dishes {
+            .dishesContent {
+                .dishesContentText {
+                    h2 {
+                        font-size: 35px;
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .dishes {
+            width: 100%;
+            min-width: auto;
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .dishes {
+            .dishesContent {
+                .dishesContentText {
+                    align-items: center;
+                }
+
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+        }
+    }

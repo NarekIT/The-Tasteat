@@ -1,0 +1,1276 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&display=swap');
+
+@mixin mainSpan {
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22.5px;
+    letter-spacing: 3px;
+    color: #fff;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    padding-top: 4.34px;
+    padding-bottom: 2px;
+}
+
+@mixin mainTitle {
+    font-family: "Cormorant Infant", serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: #292E36;
+    letter-spacing: 0.2px;
+    line-height: 56px;
+    margin-bottom: 15px;
+}
+
+* {
+    font-family: "Josefin Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+// sectionOne
+
+.sectionOne {
+    background-color: #292E36;
+    padding-top: 10px;
+
+    .sectionOneContent {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+
+        .sectionOneContentText {
+            max-width: 616px;
+            margin-bottom: 176px;
+
+            h1 {
+                font-family: "Cormorant Infant", serif;
+                font-size: 100px;
+                color: #fff;
+                letter-spacing: 0.2px;
+                font-weight: 400;
+                margin-bottom: 26px;
+            }
+
+            p {
+                font-size: 20px;
+                color: #fff;
+                letter-spacing: 0.2px;
+                font-weight: 400;
+                line-height: 30px;
+                margin-bottom: 35px;
+            }
+
+            .goldLetters {
+                color: #E1B168;
+
+                &:hover {
+                    color: #292E36;
+                    background-color: #E1B168;
+                }
+            }
+        }
+
+        .sectionOneContentImg {
+            margin-right: -20px;
+        }
+    }
+
+    // media
+
+    @media only screen and (max-width: 1400px) {
+        .sectionOneContent {
+            .sectionOneContentText {
+                margin-bottom: 100px;
+            }
+        }
+
+        .sectionOneContentImg {
+            width: 60%;
+
+            img {
+                width: 100%;
+            }
+        }
+
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionOneContent {
+            .sectionOneContentText {
+                width: 450px;
+
+                h1 {
+                    font-size: 77px;
+                }
+
+                p {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .sectionOneContentImg {
+            width: 50%;
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionOneContent {
+            .sectionOneContentText {
+                width: 350px;
+                margin-bottom: 30px;
+
+                h1 {
+                    font-size: 55px;
+                }
+            }
+
+            .sectionOneContentImg {
+                margin-right: -10px;
+            }
+        }
+
+    }
+
+    @media only screen and (max-width: 768px) {
+        .sectionOneContent {
+            flex-direction: column;
+            align-items: center;
+
+            .sectionOneContentText {
+                text-align: center;
+            }
+
+            .sectionOneContentImg {
+                width: 60%;
+                margin-right: 0;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionOneContent {
+            .sectionOneContentText {
+                width: 300px;
+            }
+
+            .sectionOneContentImg {
+                width: 70%;
+            }
+        }
+    }
+
+}
+
+// sectionTwo
+
+.sectionTwo {
+    padding: 100px 0 125px 0;
+    background-color: #FFF8F5;
+
+    .sectionTwoContent {
+        display: flex;
+        flex-direction: column;
+
+        .workingHours {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 144px;
+            width: 90%;
+
+            .workingHoursInformation {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                h5 {
+                    font-family: "Cormorant Infant", serif;
+                    font-weight: 400;
+                    font-size: 30px;
+                    letter-spacing: 0.2px;
+                    line-height: 39px;
+                    color: #292E36;
+                    margin-bottom: 5px;
+                }
+
+                span {
+                    font-size: 20px;
+                    font-weight: 400;
+                    letter-spacing: 0.2px;
+                    color: #555555;
+                    line-height: 30px;
+                }
+            }
+
+        }
+
+        .sectionTwoOurHistory {
+            display: flex;
+            justify-content: space-between;
+
+            .sectionTwoOurHistoryText {
+                width: 560px;
+
+
+                h2 {
+                    @include mainTitle;
+                }
+
+                p {
+                    font-size: 20px;
+                    letter-spacing: 0.2px;
+                    font-weight: 400;
+                    line-height: 30px;
+                    color: #555555;
+                }
+
+                .sectionTwoOurHistoryTextYear {
+                    display: flex;
+                    margin-top: 25px;
+
+                    h2 {
+                        @include mainTitle;
+                        color: #292E36;
+                        margin-bottom: 15px;
+                    }
+
+                    span {
+                        font-size: 20px;
+                        letter-spacing: 0.2px;
+                        font-weight: 400;
+                        line-height: 30px;
+                        color: #555555;
+                    }
+                }
+
+                .sectionTwoOurHistoryTextSignature {
+                    margin-top: 20px;
+
+                    h5 {
+                        margin-bottom: 20.8px;
+                        font-size: 30px;
+                        color: #555555;
+                        font-weight: 400;
+                        letter-spacing: 0.2px;
+                        line-height: 30px;
+                    }
+                }
+            }
+        }
+    }
+
+    // media
+
+    @media only screen and (max-width: 1400px) {
+        .sectionTwoContent {
+            .workingHours {
+                width: 100%;
+                flex-direction: column;
+                gap: 20px;
+
+                .workingHoursInformation {
+                    width: 100%;
+                    justify-content: space-between;
+
+                    .workingHoursInformationText {
+                        text-align: end;
+                    }
+                }
+            }
+
+            .sectionTwoOurHistory {
+                .sectionTwoOurHistoryImg {
+                    width: 53%;
+
+                    img {
+                        width: 100%;
+                    }
+                }
+
+                .sectionTwoOurHistoryText {
+                    width: 500px;
+                }
+            }
+
+        }
+
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionTwoContent {
+            .sectionTwoOurHistory {
+                .sectionTwoOurHistoryText {
+                    width: 400px;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionTwoContent {
+            .sectionTwoOurHistory {
+                .sectionTwoOurHistoryText {
+                    width: 350px;
+
+                    p {
+                        font-size: 18px;
+                    }
+
+                    .sectionTwoOurHistoryTextYear {
+                        flex-direction: column;
+
+                        .sectionTwoOurHistoryInformation {
+                            span {
+                                font-size: 18px;
+                            }
+                        }
+                    }
+                }
+
+
+                .sectionTwoOurHistoryImg {
+                    width: 45%;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+
+        .sectionTwoContent {
+            .sectionTwoOurHistory {
+                flex-direction: column;
+                align-items: center;
+
+                .sectionTwoOurHistoryImg {
+                    width: 60%;
+                    margin-bottom: 20px;
+                }
+
+                .sectionTwoOurHistoryText {
+                    text-align: center;
+
+                    h2 {
+                        font-size: 35px;
+                    }
+
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionTwoContent {
+            .workingHours {
+                .workingHoursInformation {
+                    flex-direction: column;
+
+
+
+                    .workingHoursInformationText {
+                        width: 290px;
+                        text-align: center;
+
+                        span {
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+
+            .sectionTwoOurHistory {
+                .sectionTwoOurHistoryImg {
+                    width: 80%;
+                }
+
+                .sectionTwoOurHistoryText {
+                    .sectionTwoOurHistoryTextSignature {
+                        width: 100%;
+                        margin: auto;
+                        margin-top: 20px;
+
+                        img {
+                            width: 40%;
+                            margin: auto;
+
+                        }
+                    }
+
+                    text-align: center;
+                    width: 280px;
+                }
+            }
+        }
+    }
+}
+
+// sectionThree
+
+.sectionThree {
+    padding: 145px 0 200px;
+    background-color: #fff;
+
+    .sectionThreeTitle {
+        span {
+            @include mainSpan;
+            color: #292E36 !important;
+        }
+
+    }
+
+    .sectionThreeContent {
+        margin-top: 12px;
+        display: flex;
+        justify-content: space-between;
+
+
+
+
+        .sectionThreeContentImgAndText {
+            width: 486px;
+
+            h2 {
+                @include mainTitle;
+                margin-bottom: 13px;
+            }
+
+            p {
+                font-size: 20px;
+                letter-spacing: 0.2px;
+                line-height: 30px;
+                font-weight: 400;
+                color: #555;
+                margin-bottom: 45px;
+            }
+
+            .goldLetters {
+                color: #E1B168;
+                margin-top: 60px;
+
+                &:hover {
+                    color: #fff;
+                    background-color: #E1B168;
+                }
+            }
+        }
+
+        .sectionThreeMenu h3 {
+            font-family: "Cormorant Infant", serif;
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 50px;
+            letter-spacing: 0.2px;
+            color: #292E36;
+            margin-bottom: 40px;
+        }
+
+        .sectionThreeMenuStarters,
+        .sectionThreeMenuMainDish,
+        .sectionThreeMenuDessert {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
+
+        .sectionThreeMenuStarters,
+        .sectionThreeMenuMainDish {
+            margin-bottom: 74px;
+        }
+    }
+
+    @media only screen and (max-width: 1400px) {
+        .sectionThreeContent {
+            .sectionThreeContentImgAndText {
+                width: 456px;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionThreeTitle {
+            display: flex;
+            justify-content: center;
+        }
+
+        .sectionThreeContent {
+            flex-direction: column;
+            align-items: center;
+
+            .sectionThreeContentImgAndText {
+                text-align: center;
+            }
+
+            .sectionThreeMenu {
+                margin-top: 20px;
+
+                h3 {
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionThreeContent {
+            .sectionThreeContentImgAndText {
+                text-align: center;
+
+                h2 {
+                    font-size: 35px;
+                }
+            }
+
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionThreeContent {
+            .sectionThreeContentImgAndText {
+                width: 280px;
+
+                img {
+                    width: 100%;
+                }
+            }
+
+        }
+    }
+}
+
+// sectionFour
+
+.sectionFour {
+    background-color: #292E36;
+    padding: 139px 0 130px 0;
+
+    .sectionFourTitle {
+        span {
+            @include mainSpan;
+            padding-bottom: 3px;
+        }
+    }
+
+    h2 {
+
+        @include mainTitle;
+        color: #fff;
+        margin-top: 12px;
+        margin-bottom: 8px;
+    }
+
+    p {
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 30px;
+        letter-spacing: 0.2px;
+        color: #fff;
+    }
+
+    .sectionFourCarousel {
+        margin-top: 80px;
+        width: 97.75%;
+        margin-left: auto;
+        margin-right: 0;
+
+        .simpleSlider {
+            display: flex;
+            justify-content: flex-start;
+            align-items: stretch;
+            gap: 30px;
+            overflow-x: auto;
+            padding: 10px 0;
+            scroll-behavior: smooth;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .slideItem {
+            flex: 0 0 auto;
+            width: 544px;
+            height: 100%;
+        }
+
+        .dotsContainer {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: none;
+            background: #555;
+            cursor: pointer;
+            transition: all 0.3s ease;
+
+            &.activeDot {
+                background: #E1B168;
+                transform: scale(1.2);
+            }
+
+            &:hover {
+                background: #E1B168;
+            }
+        }
+
+        .carouselControls {
+            display: none;
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionFourContentText {
+            width: 550px;
+
+            h2 {
+                font-size: 35px;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .sectionFourContentText {
+            text-align: center;
+            margin: auto;
+            width: 500px;
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionFourContentText {
+            text-align: center;
+            margin: auto;
+            width: 100%;
+        }
+
+        .sectionFourCarousel {
+            .slideItem {
+                width: 300px;
+            }
+        }
+    }
+}
+
+// sectionFive
+
+.sectionFive {
+    background-image: url('../../assets//img/restaurantImgThree.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 600px;
+}
+
+// sectionSix
+
+.sectionSix {
+    padding: 139.66px 0 120px 0;
+
+    .sectionSixContentText {
+        text-align: center;
+        width: 813px;
+        margin: auto;
+        margin-bottom: 40px;
+
+        .sectionSixTitle {
+            margin: auto;
+            margin-bottom: 12px;
+        }
+
+        span {
+            @include mainSpan;
+            color: #292E36;
+
+        }
+
+        h2 {
+            @include mainTitle;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 30px;
+            letter-spacing: 0.2px;
+            color: #555;
+        }
+    }
+
+    .sectionSixContentOurOfferDishes {
+        display: flex;
+        gap: 30px;
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionSixContentText {
+            width: 700px;
+        }
+
+        .sectionSixContentOurOfferDishes {
+            flex-direction: column;
+            align-items: center;
+
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionSixContent {
+            .sectionSixContentText {
+                h2 {
+                    font-size: 35px;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .sectionSixContent {
+            .sectionSixContentText {
+                width: 100%;
+            }
+        }
+    }
+}
+
+// sectionSevan
+
+.sectionSevan {
+    padding: 119px 0 140px 0;
+
+    .sectionSevanContentText {
+        text-align: center;
+        width: 780px;
+        margin: auto;
+        margin-bottom: 40px;
+
+        .sectionSixTitle {
+            margin: auto;
+            margin-bottom: 12px;
+        }
+
+        span {
+            font-size: 15px;
+            letter-spacing: 3px;
+            line-height: 22.5px;
+            font-weight: 400;
+            color: #292E36;
+            padding-top: 4px;
+            border-top: 1px solid #E1B168;
+            border-bottom: 1px solid #E1B168;
+
+        }
+
+        h2 {
+            @include mainTitle;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 30px;
+            letter-spacing: 0.2px;
+            color: #555;
+        }
+    }
+
+    .sectionSevanContentCard {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-gap: 30px;
+    }
+
+    .goldLetters {
+        color: #E1B168;
+        margin: auto;
+        display: block;
+        margin-top: 65px;
+
+        &:hover {
+            color: #fff;
+        }
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionSevanContentCard {
+            grid-template-columns: 2fr 2fr;
+
+        }
+
+        .sectionSevanContentText {
+            width: 700px;
+        }
+
+        .sectionSevanContentOurOfferDishes {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionSevanContent {
+            .sectionSevanContentText {
+                h2 {
+                    font-size: 35px;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .sectionSevanContent {
+            .sectionSevanContentText {
+                width: 100%;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionSevanContent {
+            .sectionSevanContentCard {
+                grid-template-columns: 1fr;
+
+            }
+
+
+        }
+    }
+}
+
+// sectionEight
+
+.sectionEight {
+    background-color: #292E36;
+    padding: 140px 0;
+
+    .sectionEightContent {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+
+        .sectionEightContentText {
+            width: 448px;
+
+            span {
+                @include mainSpan;
+                margin-bottom: 10.75px;
+            }
+
+            h2 {
+                @include mainTitle;
+                color: #fff;
+                margin-bottom: 13px;
+            }
+
+            p {
+                font-size: 20px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: 0.2px;
+                color: #FFFFFF;
+            }
+        }
+
+        .sectionEightContentCard {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 30px;
+
+            .sectionEightCard {
+                display: flex;
+                width: 254px;
+                height: 235px;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 15px;
+                border: 20px solid #323841;
+
+                img {
+                    width: 60px;
+                }
+
+                span {
+                    font-family: "Cormorant Infant", serif;
+                    font-size: 25px;
+                    letter-spacing: 0.2px;
+                    font-weight: 400;
+                    line-height: 35px;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 1400px) {
+        .sectionEightContent {
+            flex-direction: column;
+            text-align: center;
+            gap: 50px;
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionEightContent {
+            .sectionEightContentText {
+                h2 {
+                    font-size: 35px;
+                }
+
+                p {
+                    font-size: 18px;
+                }
+
+                width: 100%;
+
+            }
+        }
+
+        .sectionEightContentCard {
+            flex-direction: column;
+        }
+
+
+    }
+
+}
+
+
+// sectionNine
+
+.sectionNine {
+    padding: 142px 0 148px 0;
+
+    .sectionNineContentText {
+        width: 490px;
+        text-align: center;
+        margin: auto;
+        margin-bottom: 40px;
+
+        span {
+            font-size: 15px;
+            letter-spacing: 3px;
+            line-height: 22.5px;
+            font-weight: 400;
+            color: #292E36;
+            padding-top: 5px;
+            margin-bottom: 10.72px;
+            border-top: 1px solid #E1B168;
+            border-bottom: 1px solid #E1B168;
+        }
+
+        h2 {
+            @include mainTitle;
+            margin-bottom: 13px;
+        }
+
+        p {
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 30px;
+            letter-spacing: 0.2px;
+            color: #292E36;
+        }
+
+
+    }
+
+    .sectionNineContentCards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 50px;
+
+        .sectionNineContentCard {
+            border: 1px solid #C4C4C4;
+
+            .sectionNineImg {
+                position: relative;
+
+                img {
+                    width: 100%;
+                }
+
+                .sectionNineButton {
+                    position: absolute;
+                    top: calc(50% - 36.5px);
+                    left: calc(50% - 113.5px);
+                }
+            }
+
+            .sectionNineContentCardText {
+                padding: 49px 47px 38px 47px;
+
+                .sectionNineContentCardTextSpan {
+                    display: flex;
+                    align-items: center;
+                    gap: 30px;
+                    margin-bottom: 26px;
+
+                    span {
+                        @include mainSpan;
+                        color: #292E36;
+
+                    }
+                }
+
+                h2 {
+                    font-family: "Cormorant Infant", serif;
+                    font-size: 30px;
+                    line-height: 39px;
+                    letter-spacing: 0.2px;
+                    font-weight: 400;
+                    color: #292E36;
+                    margin-bottom: 24px;
+                }
+
+                p {
+                    font-size: 20px;
+                    font-weight: 400;
+                    line-height: 30px;
+                    letter-spacing: 0.2px;
+                    color: #555;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .sectionNineContent {
+            .sectionNineContentText {
+                h2 {
+                    font-size: 35px;
+                }
+
+                p {
+                    font-size: 18px;
+                }
+            }
+
+            .sectionNineContentCards {
+                .sectionNineContentCard {
+                    .sectionNineContentCardText {
+                        p {
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+
+            .sectionNineContentCards {
+                grid-template-columns: 1fr;
+
+                .sectionNineContentCard {
+                    .sectionNineImg {
+                        .sectionNineButton {
+                            left: calc(50% - 82px);
+                        }
+                    }
+
+                    .sectionNineContentCardText {
+                        width: 85%;
+
+                        h2 {
+                            font-size: 27px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        .sectionNineContent {
+            .sectionNineContentText {
+                width: 100%;
+            }
+
+            .sectionNineContentCards {
+                .sectionNineContentCard {
+                    .sectionNineContentCardText {
+                        .sectionNineContentCardTextSpan {
+                            justify-content: center;
+                        }
+
+                        width: 100%;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// sectionTen
+
+.sectionTen {
+    background-image: url('../../assets//img/sectionTenBg.png');
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 140px 260px;
+
+    .sectionTenContent {
+        background-color: #292e36f1;
+        padding: 140px 140px 155px 140px;
+
+        .sectionTenContentTextSpan {
+            text-align: center;
+            margin-bottom: 12px;
+
+            span {
+                @include mainSpan;
+                margin-bottom: 10.72px;
+            }
+        }
+
+        h2 {
+            @include mainTitle;
+            text-align: center;
+
+            color: #fff;
+            margin-bottom: 38px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+
+            input {
+                background-color: transparent;
+                padding: 18px 23px 18px 23px;
+                border: 1px solid #fff;
+                color: #fff;
+                outline: none;
+                font-size: 20px;
+                font-weight: 400;
+                line-height: 33px;
+            }
+
+            .sectionTenContentTextInputUp {
+                display: flex;
+                gap: 26px;
+
+                input {
+                    width: calc(50% - 13px);
+                }
+            }
+
+            .sectionTenContentTextInputDown {
+                display: flex;
+                gap: 26px;
+
+                input {
+                    width: calc(50% - 13px);
+                }
+            }
+        }
+
+        .sectionTenButton {
+            display: block;
+            margin: auto;
+            background-color: #fff;
+            border: 1px solid #fff;
+            color: #000;
+        }
+    }
+
+    @media only screen and (max-width: 1400px) {
+        padding: 140px;
+    }
+
+    @media only screen and (max-width: 1200px) {
+        .sectionTenContent {
+            form {
+                .sectionTenContentTextInputUp {
+                    flex-direction: column;
+                    align-items: center;
+
+                    input {
+                        width: auto;
+                    }
+                }
+
+                .sectionTenContentTextInputDown {
+                    flex-direction: column;
+                    align-items: center;
+
+                    input {
+                        width: auto;
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        padding: 140px 70px;
+
+        .sectionTenContent {
+            padding: 140px 70px;
+
+            h2 {
+                font-size: 35px;
+            }
+
+            .sectionTenContentText {
+                form {
+                    .sectionTenButton {
+                        width: 259px;
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 576px) {
+        padding: 140px 0px;
+
+        .sectionTenContent {
+            padding: 140px 20px;
+
+            .sectionTenContentText {
+                form {
+                    .sectionTenContentTextInputUp {
+                        input {
+                            width: 200px;
+                        }
+                    }
+
+                    .sectionTenContentTextInputDown {
+                        input {
+                            width: 200px;
+                        }
+                    }
+
+                    .sectionTenButton {
+                        width: 200px;
+                    }
+                }
+            }
+        }
+    }
+}
